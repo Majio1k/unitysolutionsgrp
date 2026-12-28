@@ -1,0 +1,18 @@
+<svg viewBox="0 0 160 160" width="160" height="160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="emGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="slGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <!-- Hexagonal corporate shield base -->
+  <path d="M80 10 L142 44 L142 116 L80 150 L18 116 L18 44 Z" fill="#111C33" stroke="url(#emGrad)" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Clean architectural U left-to-bottom stroke -->
+  <path d="M52 50 L52 90 C52 108 64 118 80 118 C96 118 108 108 108 90 L108 68" fill="none" stroke="url(#slGrad)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Emerald growth signal arrow locking into right side of U -->
+  <path d="M78 86 L108 54 M91 54 L108 54 L108 71" fill="none" stroke="url(#emGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
