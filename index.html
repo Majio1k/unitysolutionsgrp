@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unity Solutions Group LLC | Local Growth &amp; Missed-Call Automation — Philadelphia, PA</title>
+  <meta name="description" content="Stop losing $3,000+ a month to missed calls and stale Google listings. Instant Missed-Call Text-Back, Automated 5-Star Review Booster, and Google Business Profile optimization for Philadelphia trades and service businesses." />
+  <meta property="og:title" content="Unity Solutions Group LLC — Never Miss Another Philly Lead" />
+  <meta property="og:description" content="Instant Missed-Call Text-Back, 5-Star Google Review Automation &amp; Map Pack Optimization for Philadelphia local businesses. Founding Partner rate $297/mo." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0B1220;
+      --navy-card: #111A2E;
+      --navy-border: rgba(255, 255, 255, 0.10);
+      --emerald: #10B981;
+      --emerald-dark: #059669;
+      --emerald-soft: rgba(16, 185, 129, 0.14);
+      --slate-900: #0F172A;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-400: #94A3B8;
+      --slate-100: #F1F5F9;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--slate-900);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* Nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 18, 32, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--navy-border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 0.94rem;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    @media (min-width: 480px) { .brand { font-size: 1.05rem; } }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #10B981, #059669);
+      display: grid;
+      place-items: center;
+      color: #06281E;
+      font-weight: 800;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      color: #CBD5E1;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--white); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--emerald);
+      color: #052E16;
+      font-weight: 700;
+      font-size: 0.875rem;
+      padding: 10px 16px;
+      border-radius: 8px;
+      transition: transform 0.15s ease, background 0.15s ease;
+      white-space: nowrap;
+    }
+    .nav-cta:hover { background: #34D399; transform: translateY(-1px); }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at 80% 10%, rgba(16, 185, 129, 0.16), transparent 45%), var(--navy);
+      color: var(--white);
+      padding: 64px 0 76px;
+      border-bottom: 1px solid var(--navy-border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--emerald-soft);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6EE7B7;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .pill-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 8px var(--emerald);
+    }
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2rem, 4.4vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+    .hero-sub {
+      color: #CBD5E1;
+      font-size: 1.075rem;
+      max-width: 580px;
+      margin-bottom: 28px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--emerald);
+      color: #052E16;
+      font-weight: 700;
+      font-size: 0.98rem;
+      padding: 14px 24px;
+      border-radius: 10px;
+      transition: all 0.15s ease;
+    }
+    .btn-primary:hover { background: #34D399; transform: translateY(-1px); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.98rem;
+      padding: 14px 22px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+    .btn-secondary:hover { background: rgba(255, 255, 255, 0.12); }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      color: var(--slate-400);
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+    .trust-item { display: inline-flex; align-items: center; gap: 6px; }
+    .check-green { color: var(--emerald); font-weight: 800; }
+
+    /* Hero Preview Card */
+    .hero-panel {
+      background: var(--navy-card);
+      border: 1px solid var(--navy-border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px solid var(--navy-border);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+    .panel-title { font-weight: 700; font-size: 0.95rem; color: var(--white); }
+    .panel-badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #6EE7B7;
+      background: var(--emerald-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .sms-thread { display: flex; flex-direction: column; gap: 12px; }
+    .sms-event {
+      font-size: 0.78rem;
+      color: #FCA5A5;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.25);
+      padding: 8px 12px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .sms-bubble-out {
+      background: #064E3B;
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #ECFDF5;
+      padding: 12px 14px;
+      border-radius: 12px 12px 2px 12px;
+      font-size: 0.87rem;
+      align-self: flex-end;
+      max-width: 92%;
+    }
+    .sms-bubble-in {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--navy-border);
+      color: #F8FAFC;
+      padding: 12px 14px;
+      border-radius: 12px 12px 12px 2px;
+      font-size: 0.87rem;
+      align-self: flex-start;
+      max-width: 90%;
+    }
+    .sms-meta {
+      font-size: 0.72rem;
+      color: var(--slate-400);
+      margin-top: 4px;
+      display: block;
+    }
+    .panel-footer {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--navy-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: #6EE7B7;
+      font-weight: 600;
+    }
+
+    /* Section helpers */
+    section { padding: 72px 0; }
+    .section-dark { background: var(--navy); color: var(--white); }
+    .section-tint { background: #F8FAFC; border-top: 1px solid #E2E8F0; border-bottom: 1px solid #E2E8F0; }
+    .eyebrow {
+      color: var(--emerald-dark);
+      font-weight: 700;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    .section-dark .eyebrow { color: #34D399; }
+    h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+      margin-bottom: 14px;
+    }
+    .section-lead {
+      color: var(--slate-600);
+      max-width: 660px;
+      font-size: 1.02rem;
+      margin-bottom: 40px;
+    }
+    .section-dark .section-lead { color: #CBD5E1; }
+
+    /* Calculator */
+    .calc-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      background: var(--white);
+      border: 1px solid #E2E8F0;
+      border-radius: 18px;
+      padding: 28px;
+      box-shadow: 0 12px 35px rgba(15, 23, 42, 0.06);
+    }
+    .calc-controls { display: flex; flex-direction: column; gap: 24px; }
+    .slider-group label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--slate-900);
+      margin-bottom: 10px;
+    }
+    .slider-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--emerald-dark);
+      background: #ECFDF5;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--emerald);
+      height: 8px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .slider-hints {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      color: var(--slate-600);
+      margin-top: 6px;
+    }
+    .calc-results {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 14px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .res-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--slate-400);
+      font-weight: 600;
+    }
+    .res-big {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2.1rem, 4vw, 2.9rem);
+      font-weight: 800;
+      color: #FCA5A5;
+      line-height: 1.05;
+      margin-top: 4px;
+    }
+    .res-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--navy-border);
+    }
+    .res-mini-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #34D399;
+      margin-top: 2px;
+    }
+    .res-callout {
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 10px;
+      padding: 13px 15px;
+      font-size: 0.88rem;
+      color: #ECFDF5;
+      line-height: 1.5;
+    }
+
+    /* 3 Pillars */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid #E2E8F0;
+      border-radius: 16px;
+      padding: 28px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.07);
+    }
+    .card-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #ECFDF5;
+      color: var(--emerald-dark);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      font-size: 1.05rem;
+    }
+    .card h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--slate-900);
+    }
+    .card p { color: var(--slate-600); font-size: 0.95rem; margin-bottom: 14px; }
+    .card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .card li { font-size: 0.88rem; color: var(--slate-700); display: flex; gap: 8px; }
+
+    /* Pricing */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .price-card {
+      background: var(--navy-card);
+      border: 1px solid var(--navy-border);
+      border-radius: 18px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price-card.featured {
+      border: 2px solid var(--emerald);
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.10), var(--navy-card) 45%);
+      position: relative;
+    }
+    .price-tag {
+      display: inline-block;
+      background: var(--emerald);
+      color: #052E16;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .price-tag.muted {
+      background: rgba(255, 255, 255, 0.10);
+      color: #CBD5E1;
+    }
+    .price-amount {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 2.65rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+      margin: 10px 0 6px;
+    }
+    .price-amount span { font-size: 1rem; font-weight: 500; color: var(--slate-400); }
+    .price-desc { color: #CBD5E1; font-size: 0.92rem; margin-bottom: 22px; }
+    .price-list { list-style: none; display: flex; flex-direction: column; gap: 11px; margin-bottom: 26px; }
+    .price-list li { display: flex; gap: 10px; font-size: 0.92rem; color: #E2E8F0; }
+
+    /* CTA Box */
+    .cta-box {
+      background: linear-gradient(135deg, #0B1220 0%, #13223F 100%);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 42px 28px;
+      text-align: center;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    .cta-box h2 { color: var(--white); margin-bottom: 12px; }
+    .cta-box p { color: #CBD5E1; max-width: 600px; margin: 0 auto 26px; }
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    /* Footer */
+    footer {
+      background: #070C16;
+      color: var(--slate-400);
+      padding: 34px 0;
+      font-size: 0.86rem;
+      border-top: 1px solid var(--navy-border);
+    }
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: space-between;
+    }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .hero-grid { grid-template-columns: 1.15fr 0.85fr; gap: 48px; }
+      .calc-wrap { grid-template-columns: 1.1fr 0.9fr; padding: 36px; gap: 36px; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+      .cta-box { padding: 56px 48px; }
+      .footer-inner { flex-direction: row; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <svg viewBox="0 0 160 160" width="38" height="38" style="display:block;flex-shrink:0" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="uEm" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#34D399"/><stop offset="100%" stop-color="#059669"/></linearGradient></defs><path d="M80 10 L142 44 L142 116 L80 150 L18 116 L18 44 Z" fill="#111C33" stroke="url(#uEm)" stroke-width="6" stroke-linejoin="round"/><path d="M52 50 L52 90 C52 108 64 118 80 118 C96 118 108 108 108 90 L108 68" fill="none" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 86 L108 54 M91 54 L108 54 L108 71" fill="none" stroke="url(#uEm)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Unity Solutions Group</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#calculator">ROI Calculator</a>
+        <a href="#system">The 3-Part System</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#audit">Free Audit</a>
+      </nav>
+      <a href="#audit" class="nav-cta">Free 5-Min Audit</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill">
+          <span class="pill-dot"></span>
+          Philadelphia Local Business Automation
+        </div>
+        <h1>Stop Losing $3,000+ a Month to Missed Calls &amp; Stale Google Listings.</h1>
+        <p class="hero-sub">
+          We install the <strong>&ldquo;Never Miss Another Lead&rdquo; Local Growth System</strong> for Philadelphia plumbers, HVAC pros, roofers, barbershops, and auto shops — turning unanswered rings into booked jobs and 5-star Google reviews on autopilot.
+        </p>
+        <div class="hero-actions">
+          <a href="#audit" class="btn-primary">Get Your Free 5-Min Philly Audit</a>
+          <a href="tel:+12155094380" class="btn-secondary">Call (215) 509-4380</a>
+        </div>
+        <div class="trust-row">
+          <span class="trust-item"><span class="check-green">&#10003;</span> No Long-Term Contracts</span>
+          <span class="trust-item"><span class="check-green">&#10003;</span> 14-Day Setup Guarantee</span>
+          <span class="trust-item"><span class="check-green">&#10003;</span> Built for Philly Trades</span>
+        </div>
+      </div>
+
+      <div class="hero-panel" aria-label="Live Missed-Call Text-Back Simulation">
+        <div class="panel-header">
+          <span class="panel-title">Live Lead Rescue Flow</span>
+          <span class="panel-badge">Auto-Reply in 8 Sec</span>
+        </div>
+        <div class="sms-thread">
+          <div class="sms-event">
+            <span>Missed Call: (215) 555-0194</span>
+            <span>Tech on job site</span>
+          </div>
+          <div class="sms-bubble-out">
+            Hey! Sorry we missed your call — we&rsquo;re on a job right now. How can we help today? Reply here and we&rsquo;ll get you right on the schedule.
+            <span class="sms-meta">Sent automatically 8 seconds after ring</span>
+          </div>
+          <div class="sms-bubble-in">
+            Need a water heater leak checked in South Philly today if possible!
+            <span class="sms-meta">Customer kept off Google &rarr; Booked $650 job</span>
+          </div>
+        </div>
+        <div class="panel-footer">
+          <span>+ Auto 5-Star Google Review SMS after job</span>
+          <span>24/7 Active</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator" class="section-tint">
+    <div class="container">
+      <div class="eyebrow">Missed-Call ROI Calculator</div>
+      <h2>How Much Is Voicemail Costing Your Shop Every Month?</h2>
+      <p class="section-lead">
+        80% of callers who hit voicemail don&rsquo;t leave a message — they immediately call the next listing on Google. Slide your real numbers below.
+      </p>
+
+      <div class="calc-wrap">
+        <div class="calc-controls">
+          <div class="slider-group">
+            <label for="missedSlider">
+              <span>Missed Calls Per Week</span>
+              <span class="slider-val" id="missedVal">5 calls</span>
+            </label>
+            <input type="range" id="missedSlider" min="1" max="25" step="1" value="5" />
+            <div class="slider-hints"><span>1/wk</span><span>12/wk</span><span>25/wk</span></div>
+          </div>
+
+          <div class="slider-group">
+            <label for="jobSlider">
+              <span>Average Job Value</span>
+              <span class="slider-val" id="jobVal">$450</span>
+            </label>
+            <input type="range" id="jobSlider" min="150" max="2500" step="50" value="450" />
+            <div class="slider-hints"><span>$150</span><span>$1,300</span><span>$2,500+</span></div>
+          </div>
+
+          <div class="slider-group">
+            <label for="closeSlider">
+              <span>Typical Close Rate on Answered Leads</span>
+              <span class="slider-val" id="closeVal">40%</span>
+            </label>
+            <input type="range" id="closeSlider" min="10" max="80" step="5" value="40" />
+            <div class="slider-hints"><span>10%</span><span>45%</span><span>80%</span></div>
+          </div>
+        </div>
+
+        <div class="calc-results">
+          <div>
+            <div class="res-label">Estimated Monthly Revenue Lost to Voicemail</div>
+            <div class="res-big" id="monthlyLost">$3,897</div>
+          </div>
+
+          <div class="res-grid">
+            <div>
+              <div class="res-label">Annual Revenue Lost</div>
+              <div class="res-mini-val" id="annualLost" style="color:#FDE68A;">$46,764</div>
+            </div>
+            <div>
+              <div class="res-label">Jobs Saved / Month</div>
+              <div class="res-mini-val" id="jobsSaved">~8.7 jobs</div>
+            </div>
+          </div>
+
+          <div class="res-callout" id="roiCallout">
+            <strong>The Math:</strong> At $450/job, saving just <strong>1 extra call a month</strong> covers your entire $297/mo Founding Partner system with cash left over — and saving 8 jobs pays for an entire year.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="system">
+    <div class="container">
+      <div class="eyebrow">The 3-Pillar System</div>
+      <h2>Everything Built &amp; Managed for You in 7 Days</h2>
+      <p class="section-lead">
+        Zero software headaches. You keep doing the work in the field while Unity Solutions Group captures every lead and builds your Google reputation automatically.
+      </p>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-num">01</div>
+          <h3>Instant Missed-Call Text-Back</h3>
+          <p>When you&rsquo;re on a roof, under a sink, or mid-cut and miss a call, our system texts the caller back within 10 seconds.</p>
+          <ul>
+            <li><span class="check-green">&#10003;</span> Stops callers from calling competitors</li>
+            <li><span class="check-green">&#10003;</span> Captures name &amp; job details by text</li>
+            <li><span class="check-green">&#10003;</span> Works 24/7 including after-hours</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-num">02</div>
+          <h3>Automated 5-Star Review Booster</h3>
+          <p>Turn happy customers into Google proof without awkwardly chasing anyone for reviews.</p>
+          <ul>
+            <li><span class="check-green">&#10003;</span> 1-tap SMS review invite after each job</li>
+            <li><span class="check-green">&#10003;</span> Custom QR card for invoices &amp; counters</li>
+            <li><span class="check-green">&#10003;</span> Steady weekly 5-star review velocity</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="card-num">03</div>
+          <h3>Google Business Profile Tune-Up</h3>
+          <p>Fix the hidden gaps keeping your shop out of Philadelphia&rsquo;s Top-3 Google Map Pack.</p>
+          <ul>
+            <li><span class="check-green">&#10003;</span> Primary &amp; secondary category optimization</li>
+            <li><span class="check-green">&#10003;</span> Philly neighborhood service-area setup</li>
+            <li><span class="check-green">&#10003;</span> Photos, Q&amp;A &amp; local keyword tune-up</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section-dark">
+    <div class="container">
+      <div style="text-align:center; max-width:640px; margin:0 auto 44px;">
+        <div class="eyebrow">Simple, Transparent Pricing</div>
+        <h2>One Saved Job Pays for the System</h2>
+        <p class="section-lead" style="margin:0 auto;">
+          No long-term lock-ins. No surprise agency fees. Backed by our 14-day setup guarantee.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card featured">
+          <div>
+            <span class="price-tag">First 3 Philly Partners Only</span>
+            <h3 style="font-size:1.35rem; font-weight:800; color:#fff;">Founding Partner Rate</h3>
+            <div class="price-amount">$297<span>/month</span></div>
+            <p class="price-desc">Locked in for life for our first 3 Philadelphia local business partners.</p>
+            <ul class="price-list">
+              <li><span class="check-green">&#10003;</span> Instant Missed-Call Text-Back (&lt;10 sec)</li>
+              <li><span class="check-green">&#10003;</span> Automated 5-Star Google Review SMS + QR</li>
+              <li><span class="check-green">&#10003;</span> Full Google Business Profile Optimization</li>
+              <li><span class="check-green">&#10003;</span> 7-Day Launch &amp; 14-Day Setup Guarantee</li>
+              <li><span class="check-green">&#10003;</span> Month-to-Month &mdash; Cancel Anytime</li>
+            </ul>
+          </div>
+          <a href="mailto:info@unitysolutionsgrp.com?subject=Founding%20Partner%20Audit%20%E2%80%94%20Unity%20Solutions%20Group" class="btn-primary" style="width:100%;">Claim Founding Partner Spot</a>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <span class="price-tag muted">Standard Agency Plan</span>
+            <h3 style="font-size:1.35rem; font-weight:800; color:#fff;">Growth Retainer</h3>
+            <div class="price-amount">$397<span>/month</span></div>
+            <p class="price-desc">Complete done-for-you lead capture &amp; reputation engine after founding spots fill.</p>
+            <ul class="price-list">
+              <li><span class="check-green">&#10003;</span> Everything in the 3-Pillar System</li>
+              <li><span class="check-green">&#10003;</span> Quarterly Google Map Pack Refresh</li>
+              <li><span class="check-green">&#10003;</span> Custom Missed-Call &amp; Holiday Scripts</li>
+              <li><span class="check-green">&#10003;</span> Direct Local Philadelphia Support</li>
+              <li><span class="check-green">&#10003;</span> Month-to-Month &mdash; Zero Contracts</li>
+            </ul>
+          </div>
+          <a href="mailto:info@unitysolutionsgrp.com?subject=Free%20Local%20Growth%20Audit%20%E2%80%94%20Unity%20Solutions%20Group" class="btn-secondary" style="width:100%;">Request Growth Audit</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="audit">
+    <div class="container">
+      <div class="cta-box">
+        <div class="eyebrow" style="color:#34D399;">Zero Obligation &bull; Built for Philly Owners</div>
+        <h2>Request a Free 5-Minute Philly Local Audit</h2>
+        <p>
+          We&rsquo;ll review your Google Business Profile, test your missed-call speed, and send you a quick 3-bullet breakdown showing exactly how many local leads you can recover this month.
+        </p>
+        <div class="cta-actions">
+          <a href="mailto:info@unitysolutionsgrp.com?subject=Free%20Local%20Growth%20Audit%20%E2%80%94%20Unity%20Solutions%20Group" class="btn-primary">
+            Email for Free 5-Min Audit
+          </a>
+          <a href="tel:+12155094380" class="btn-secondary">
+            Call or Text (215) 509-4380
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;">Unity Solutions Group LLC</strong> &middot; Philadelphia, PA
+      </div>
+      <div>
+        Samaj Starr &middot; <a href="mailto:info@unitysolutionsgrp.com" style="color:#6EE7B7;">info@unitysolutionsgrp.com</a> &middot; <a href="tel:+12155094380" style="color:#CBD5E1;">(215) 509-4380</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const missedEl = document.getElementById('missedSlider');
+    const jobEl = document.getElementById('jobSlider');
+    const closeEl = document.getElementById('closeSlider');
+
+    const missedVal = document.getElementById('missedVal');
+    const jobVal = document.getElementById('jobVal');
+    const closeVal = document.getElementById('closeVal');
+    const monthlyLostEl = document.getElementById('monthlyLost');
+    const annualLostEl = document.getElementById('annualLost');
+    const jobsSavedEl = document.getElementById('jobsSaved');
+    const roiCalloutEl = document.getElementById('roiCallout');
+
+    function fmt(n) {
+      return '$' + Math.round(n).toLocaleString('en-US');
+    }
+
+    function updateCalc() {
+      const missed = Number(missedEl.value);
+      const job = Number(jobEl.value);
+      const closePct = Number(closeEl.value) / 100;
+
+      missedVal.textContent = missed + (missed === 1 ? ' call' : ' calls');
+      jobVal.textContent = fmt(job);
+      closeVal.textContent = Math.round(closePct * 100) + '%';
+
+      const monthlyJobs = missed * 4.33 * closePct;
+      const monthlyRev = monthlyJobs * job;
+      const annualRev = monthlyRev * 12;
+
+      monthlyLostEl.textContent = fmt(monthlyRev);
+      annualLostEl.textContent = fmt(annualRev);
+      jobsSavedEl.textContent = '~' + monthlyJobs.toFixed(1) + ' jobs';
+
+      const annualCost = 297 * 12; // $3,564
+      const jobsForYear = Math.max(1, Math.ceil(annualCost / job));
+      if (job >= annualCost) {
+        roiCalloutEl.innerHTML = '<strong>The Math:</strong> At ' + fmt(job) + '/job, <strong>just ONE saved job</strong> pays for an entire year of Unity Solutions Group ($3,564/yr) with cash to spare.';
+      } else if (jobsForYear <= 3) {
+        roiCalloutEl.innerHTML = '<strong>The Math:</strong> At ' + fmt(job) + '/job, 1 saved job pays for ' + (job / 297).toFixed(1) + ' months — and saving just <strong>' + jobsForYear + ' jobs all year</strong> pays for the full 12 months.';
+      } else {
+        const jobsPerMonth = Math.max(1, Math.ceil(297 / job));
+        roiCalloutEl.innerHTML = '<strong>The Math:</strong> At ' + fmt(job) + '/job, saving just <strong>' + jobsPerMonth + (jobsPerMonth === 1 ? ' extra job' : ' extra jobs') + ' a month</strong> pays for your $297/mo system — while rescuing ~' + monthlyJobs.toFixed(1) + ' leads/mo.';
+      }
+    }
+
+    missedEl.addEventListener('input', updateCalc);
+    jobEl.addEventListener('input', updateCalc);
+    closeEl.addEventListener('input', updateCalc);
+    updateCalc();
+  </script>
+</body>
+</html>
